@@ -15,7 +15,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 
-// Solusi 2: Form dengan State Hoisting (slide P4 hal. 30)
+// Hands-on 2-solusi: Form dengan State Hoisting (slide P4 hal. 30)
 // Reusable TextField component dengan state hoisting —
 // komponen LabeledTextField sendiri STATELESS (tidak punya state internal),
 // state-nya dipegang oleh parent (Handson2ScreenSolusi) dan dikirim turun lewat parameter.

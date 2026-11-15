@@ -17,7 +17,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 
-// Solusi 1: Counter App dengan State (slide P4 hal. 29)
+// Hands-on 1-solusi: Counter App dengan State (slide P4 hal. 29)
 // Tugas: Buat counter dengan increment, decrement, dan reset.
 
 // Checklist:

@@ -26,7 +26,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 
-// Solusi 3: Todo App dengan ViewModel — implementasi MVVM pattern (slide P4 hal. 31)
+// Hands-on 3-solusi: Todo App dengan ViewModel — implementasi MVVM pattern (slide P4 hal. 31)
 // Checklist:
 // [ ] Data class Todo
 // [ ] TodoUiState dengan list
