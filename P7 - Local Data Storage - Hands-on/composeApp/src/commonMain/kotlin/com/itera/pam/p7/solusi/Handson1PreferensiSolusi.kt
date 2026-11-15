@@ -13,7 +13,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.itera.pam.p7.db.AppDatabase
 
-// Hands-on 1: "DataStore Preferences Sederhana"
+// Hands-on 1-solusi: "DataStore Preferences Sederhana"
 //
 // CATATAN PENTING: DataStore Preferences versi Multiplatform butuh setup
 // tambahan (okio + path provider per-platform) yang cukup rumit untuk

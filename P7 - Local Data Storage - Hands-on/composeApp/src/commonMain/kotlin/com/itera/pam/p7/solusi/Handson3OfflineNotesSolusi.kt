@@ -10,7 +10,7 @@ import androidx.compose.ui.unit.dp
 import com.itera.pam.p7.db.AppDatabase
 import com.itera.pam.p7.latihan.CatatanRepository
 
-// Hands-on 3: Offline-First — Tampilkan & Hapus Catatan
+// Hands-on 3-solusi: Offline-First — Tampilkan & Hapus Catatan
 // Gunakan CatatanRepository dari Handson2Repository.kt (yang sudah kamu
 // lengkapi) untuk menampilkan daftar catatan dalam LazyColumn, form untuk
 // menambah catatan baru, dan tombol hapus per item.

@@ -12,7 +12,7 @@ import kotlinx.coroutines.flow.Flow
 import app.cash.sqldelight.coroutines.asFlow
 import app.cash.sqldelight.coroutines.mapToList
 
-// Hands-on 2: SQLDelight — Insert & Query
+// Hands-on 2-solusi: SQLDelight — Insert & Query
 // Lengkapi CatatanRepository di bawah agar bisa membaca semua catatan
 // sebagai Flow (otomatis emit ulang saat data berubah) dan menambah/
 // menghapus catatan. Kamu akan memakai repository ini di Latihan 3.
