@@ -8,7 +8,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.itera.pam.p1.getPlatformName
 
-// Hands-on 1: Expect/Actual — Info Platform
+// Hands-on 1-solusi: Expect/Actual — Info Platform
 // getPlatformName() sudah didefinisikan lewat expect/actual (lihat Platform.kt
 // dan Platform.android.kt / Platform.ios.kt / Platform.desktop.kt).
 //
@@ -17,7 +17,6 @@ import com.itera.pam.p1.getPlatformName
 //         contoh: "Halo dari Android 34!" / "Halo dari Desktop JVM 21!"
 
 fun getGreetingMessage(): String {
-    // Kode ku di sini...
     val platformName = getPlatformName()
     return "Halo dari $platformName"
 }

@@ -13,7 +13,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 
-// Hands-on 2: State & Recomposition — Counter
+// Hands-on 2-solusi: State & Recomposition — Counter
 // Tugas: Buat counter sederhana dengan tombol tambah (+) dan kurang (-),
 // menggunakan remember { mutableStateOf(...) } agar UI otomatis recompose
 // setiap kali nilainya berubah.

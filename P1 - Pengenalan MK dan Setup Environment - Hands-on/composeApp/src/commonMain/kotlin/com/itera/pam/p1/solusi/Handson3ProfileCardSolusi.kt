@@ -11,7 +11,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.itera.pam.p1.getPlatformName
 
-// Hands-on 3: Layout Dasar — Profile Card
+// Hands-on 3-solusi: Layout Dasar — Profile Card
 // Tugas: Susun sebuah "kartu profil" sederhana berisi nama, NIM, dan platform
 // yang sedang berjalan, menggunakan Card, Column, Row, dan Modifier.
 
