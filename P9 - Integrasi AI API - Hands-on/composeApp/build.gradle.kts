@@ -33,7 +33,7 @@ kotlin {
 
     sourceSets {
         val desktopMain by getting
-        val iosMain by getting
+        val iosMain by creating
 
         androidMain.dependencies {
             implementation(compose.preview)
