@@ -73,3 +73,10 @@ class CounterTestSolusi {
 
 // TODO 6 (Assert Hasil Reset)
 // Baris 1: Memvalidasi bahwa nilai counter.value.value benar-benar sudah kembali ke 0.
+
+// CounterTest — Menguji Logika Angka (Tambah, Kurang, Reset)
+// • Tujuan: Memastikan kelas pencatat angka (Counter) berjalan sesuai aturan logika aplikasi.
+// • Yang Dites:
+//   i. Increment: Apakah memanggil increment() 2 kali benar-benar membuat angka bertambah dari 0 jadi 2?
+//   ii. Decrement (Batas Minimum): Jika angka masih 0 lalu di-decrement(), apakah nilainya tetap 0? (Aplikasi tidak boleh menampilkan angka negatif seperti -1).
+//   iii. Reset: Apakah memanggil reset() mengembalikan angka berapa pun kembali ke 0?

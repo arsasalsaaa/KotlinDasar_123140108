@@ -42,3 +42,7 @@ class SessionLoggerTestSolusi {
 // TODO 3 (Assert Resolusi Dependency)
 // Baris 1 (assertNotNull(counter)): Memastikan instance Counter berhasil dibuat dan di-inject oleh Koin (tidak null).
 // Baris 2 (assertNotNull(sessionLogger)): Memastikan instance SessionLogger (beserta dependency ClockProvider-nya) berhasil dirangkai dan di-inject oleh Koin dengan sukses.
+
+// KoinModuleTest — Menguji Perakitan Komponen (Dependency Injection)
+// • Tujuan: Memastikan konfigurasi Koin DI di file  AppModule.kt sudah benar.
+// • Yang Dites: Memastikan Koin berhasil merangkai dan menyediakan objek Counter dan SessionLogger secara otomatis tanpa ada objek yang bermasalah atau bernilai null (kosong).

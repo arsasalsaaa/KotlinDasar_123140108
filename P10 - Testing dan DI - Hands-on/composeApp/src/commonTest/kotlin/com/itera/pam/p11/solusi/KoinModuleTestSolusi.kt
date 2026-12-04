@@ -58,3 +58,8 @@ class KoinModuleTestSolusi : KoinTest {
 
 // TODO 5 (Assert Elapsed Time)
 // Baris 1: logger.endSession() menghitung selisih waktu dari penanda awal. assertEquals memverifikasi bahwa selisih durasi yang dikembalikan persis 5.seconds.
+
+// SessionLoggerTest — Menguji Pencatat Waktu pakai "Jam Palsu" (Test Double)
+// • Tujuan: Menguji kelas penghitung durasi waktu (SessionLogger).
+// • Mengapa Butuh Jam Palsu (FakeClockProvider)?: Jika dites pakai jam asli HP, test Anda harus menunggu 5 detik beneran di dunia nyata (dan hasilnya bisa beda-beda tipis tergantung kecepatan laptop/HP ➔ flaky test).
+// • Yang Dites: Dengan jam palsu, kita bisa "memajukan" waktu 5 detik secara instant di dalam kode, lalu memverifikasi apakah SessionLogger menghitung durasi 5 detik tersebut dengan akurat.
